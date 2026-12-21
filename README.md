@@ -8,8 +8,9 @@ controls, headphone-unplug pause, audio focus handling, and a saved-songs list (
 
 ## Build
 
-Push this folder to a GitHub repo. The `Build APK` workflow runs on every push (or start it from the Actions tab).
-Download `LiteTunes-apk` from the finished run, unzip it and install `app-release.apk`.
+The `Build Android APK` workflow builds a release APK on pushes and pull requests to `main`, or when started
+manually from the Actions tab. Download the `LiteTunes-apk` artifact from the completed run, unzip it, and install
+`app-release.apk`.
 
 Locally: `gradle :app:assembleRelease` with JDK 17, Gradle 8.11+ and the Android SDK (platform 34).
 
